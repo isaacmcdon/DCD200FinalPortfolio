@@ -5,19 +5,19 @@ All reflections
 Figure out where to host audio & video files
 Final short reflection over everything
 Export as md file-->
-<h2>title test</h2>
+<h2>Placeholder Markdown Reflection (might not be required)</h2>
 <p>This is a reflection</p>
 <a>Figure out embed link/image here</a>
-<h2>title test</h2>
+<h2>Placeholder Soundscapes Title</h2>
 <p>This is a reflection</p>
 <a>Figure out embed link/image here</a>
-<h2>title test</h2>
+<h2>Placeholder Short Video Title</h2>
 <p>This is a reflection</p>
 <a>Figure out embed link/image here</a>
-<h2>title test</h2>
+<h2>Tracking Pulse</h2>
 <p>This is a reflection</p>
 <a>Figure out embed link/image here</a>
-<h2>title test</h2>
+<h2>The Embroidery of Ao Oni</h2>
 <p>This is a reflection</p>
 <a>Figure out embed link/image here</a>
 <h2>Reflection</h2>
