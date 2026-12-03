@@ -1,4 +1,5 @@
 # The Digital Culture & Design Experience
+
 ## What is Markdown?
 Markdown is a markup language used to edit and create text documents. What makes Markdown stand out from others is the ability to use tools within Markdown to customize text to eventually convert it to HTML. I want to cover what John Gruber covers in Markdown and his questions he leaves readers to interpret.
 1. Markdown is incredibly simple to get into and understand documentation with. Paragraphs, headers, and other tools can be navigated with a simple [Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet) that’s setup is clean and allows smooth navigation. No external software is needed to use markdown. Essays and online posts with the intention of written information can be done, but Markdown’s structure doesn’t allow more complex things like tables, footnotes, and metadata. Markdown isn’t a neutral, as it pertains to specific types of writing and leaves other more complex to organize information outside.
@@ -29,7 +30,7 @@ One of the changes I want to make in the future is a timer that ticks down befor
 ## The Embroidery of Ao Oni
 Both fabric work and digital design have a similar process with creating art itself, though fabric work has to take into account that it will be applied on a surface. When designing something you have to layer things properly. Figured this out the hard way whilst using Inkscape, and the extension Inkstitch, to go back and move layers and add holes to layers underneath. If layers are left unorganized it results in the stitching process taking significantly longer to stitch a design. Inkscape is a pleasant program to use and Inkstitch provides insight for exporting the design to a cloth.
 ![Finalized Ao Oni Piece](AoOniInkscape.png)
-Placeholder spot for short video
+![AoOniRendering](https://youtu.be/JtZLk61ikpE)
 
 ## Reflection
 Conclude the portfolio with a short overall reflection on your learning throughout the semester.
