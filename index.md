@@ -8,7 +8,7 @@ Markdown is a language that maximizes its simplicity for public use. Though this
 
 ## Walk through the rain
 I learned a decent bit throughout the soundscape assignment. While I already had experience with editing audio before, adobe audition was a somewhat new experience. The mixing that audition allows was versatile and allowed smooth transitions from one sound into another. Next time I will be sure to pay closer attention to how loud the audio is, as the platform itself showed that it was playing fine but I should reflect that off the visual audio on each part itself. For next time I go out to rent technology I will make sure to have all the needed tools in order to utilize the technology.
-Get Yt link here  
+![Audio]()  
 
 ## Placeholder Short Video Title
 1. I learned about premiere pro and how to navigate the software to put a video together.
@@ -16,7 +16,7 @@ Get Yt link here
 3. Editing a digital video needs attention to several aspects such as trimming clips, smooth transitions, and audio quality for each shot included. Non-linear editing is changes with a video without proper order.
 4. I would of not recorded things on my phone in the first place had I known that the video quality when moved would of been bitcrushed into oblivion.
 Video as a format extends itself to artistic medium, lowering video quality (blurring vision to indicate being blinded/dizzy) or shots that would obstruct things can be done on purpose for telling a story. Speilmann also uses video to make abstract art that intertwines humanity with technology.
-Upload unlisted youtube video here  
+![Film Placeholder]() 
 
 ## Tracking Pulse
 The following is a report after completion of Make It Pulse.
