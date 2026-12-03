@@ -1,5 +1,7 @@
 # The Digital Culture & Design Experience
-
+TODO: shorten down a lot of the text to not be bloated. Fix youtube links to open & display thumbnail image. DELETE THIS LINE LATER  
+###Introduction
+Purpose for taking class and brief course overview on what I have done.  
 ## What is Markdown?
 Markdown is a markup language used to edit and create text documents. What makes Markdown stand out from others is the ability to use tools within Markdown to customize text to eventually convert it to HTML. I want to cover what John Gruber covers in Markdown and his questions he leaves readers to interpret.  
 1. Markdown is incredibly simple to get into and understand documentation with. Paragraphs, headers, and other tools can be navigated with a simple [Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet) that’s setup is clean and allows smooth navigation. No external software is needed to use markdown. Essays and online posts with the intention of written information can be done, but Markdown’s structure doesn’t allow more complex things like tables, footnotes, and metadata. Markdown isn’t a neutral, as it pertains to specific types of writing and leaves other more complex to organize information outside.  
