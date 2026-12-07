@@ -1,6 +1,6 @@
-# The Digital Culture & Design Experience
-###Introduction
-Purpose for taking class and brief course overview on what I have done.  
+# The Digital Culture & Design Experience  
+### Introduction  
+DCD 200 has shown me the ropes on tools used and where the DCD major extends to. Throughout the internet DCD holds a important role in making user navigation and creation a smooth process with satisfactory results. Editing platforms for text documents, audio, video, circuit board coding, and embroidery all have their uses within the digital and physical world.  
 ## What is Markdown?
 Markdown is a markup language used to edit and create text documents. The unique aspect is from the customization and tools within that can convert to HTML. Markdown has simple tools such as paragraphs, headers and others that are within the [Cheatsheet](https://github.com/adam-p/markdown-here/wiki/markdown-cheatsheet). No external software is needed to use markdown. Whilst Essays and other posts can be done Markdown is restricted from tables, footnotes, and metadata. Markdown isn’t a neutral, as it pertains to specific types of writing and leaves other more complex to organize information outside.  
 Usage of regular expression over grammar demonstrates Markdown’s priority of simplicity and practicality. Markdown has the capability (and intention) to convert text into HTML. This works out for simple text, though when specific syntax is needed to interact with one another Markdown struggles. As more people began using Markdown more complex usages began arising, eventually resulting in CommonMark. More rules formed around Markdown with how it gets parsed. Markdown’s simple nature had caused several roadblocks when users attempted to make more complex creations as the language grew.  
@@ -34,9 +34,7 @@ _How it should look versus what often happens_:
 Both fabric work and digital design have a similar process with creating art itself, though fabric work has to take into account that it will be applied on a surface. When designing something you have to layer things properly. Figured this out the hard way whilst using Inkscape, and the extension Inkstitch, to go back and move layers and add holes to layers underneath. If layers are left unorganized it results in the stitching process taking significantly longer to stitch a design. Inkscape is a pleasant program to use and Inkstitch provides insight for exporting the design to a cloth.
 ![Finalized Ao Oni Piece](AoOniInkscape.png)
 <a href="https://www.youtube.com/watch?v=JtZLk61ikpE" target="_blank">
-  <img src="https://img.youtube.com/vi/JtZLk61ikpE/hqdefault.jpg" alt="Ao Oni Embroidery Screen Recording" width="560">
+  <img src="https://img.youtube.com/vi/JtZLk61ikpE/hqdefault.jpg" alt="Ao Oni Embroidery Screen Recording" width="360">
 </a>
 ## Reflection
-Conclude the portfolio with a short overall reflection on your learning throughout the semester.
-
-Making the Github page itself had a few hurdles. I still haven't managed to figure out how to open a link in a different tab, as for html the target="_blank" line doesn't seem to work.
+DCD 200 has helped me understand the purpose and find my footing within the major. Each unit gave a interactive experience helping learn and expand techniques for the future. Troubleshooting also typically led to a deeper understanding of each given unit and how the platforms / technology works. Given a roadblock I did encounter whilst finishing this Github page was how to open a link in a different tab. The html the target="_blank" line doesn't seem to work mixed within a md file. This is just the start of my journey within the DCD major, with DCD 200 being just the start to my portfolio.
