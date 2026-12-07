@@ -31,7 +31,7 @@ _How it should look versus what often happens_:
 ![MakeItPulseExample2](MakeItPulseIncorrectExample.png)    
 
 ## The Embroidery of Ao Oni
-Both fabric work and digital design have a similar process with creating art itself, though fabric work has to take into account that it will be applied on a surface. When designing something you have to layer things properly. Figured this out the hard way whilst using Inkscape, and the extension Inkstitch, to go back and move layers and add holes to layers underneath. If layers are left unorganized it results in the stitching process taking significantly longer to stitch a design. Inkscape is a pleasant program to use and Inkstitch provides insight for exporting the design to a cloth.
+Both fabric work and digital design have a similar process with creating art itself, though fabric work has to take into account that it will be applied on a surface. When designing something you have to layer things properly. Figured this out the hard way whilst using Inkscape, and the extension Inkstitch, to go back and move layers and add holes to layers underneath. If layers are left unorganized it results in the stitching process taking significantly longer to stitch a design. Inkscape is a pleasant program to use and Inkstitch provides insight for exporting the design to a cloth.  
 ![Finalized Ao Oni Piece](AoOniInkscape.png)
 <a href="https://www.youtube.com/watch?v=JtZLk61ikpE" target="_blank">
   <img src="https://img.youtube.com/vi/JtZLk61ikpE/hqdefault.jpg" alt="Ao Oni Embroidery Screen Recording" width="360">
