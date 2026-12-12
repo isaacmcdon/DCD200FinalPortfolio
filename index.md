@@ -12,7 +12,7 @@ I learned a decent bit throughout the soundscape assignment. While I already had
   <img src="https://img.youtube.com/vi/v7Z-gG2wOBo/hqdefault.jpg" alt="Soundscape audio" width="360">
 </a>
 
-## Placeholder Short Video Title
+## Campfire Film
 1. I learned about premiere pro and how to navigate the software to put a video together.  
 2. Video comes in mp4, WAV, mov files. Also to keep in mind that the way the film is recorded is to be kept in mind, as 1080p will turn out differently from 480p quality wise.  
 3. Editing a digital video needs attention to several aspects such as trimming clips, smooth transitions, and audio quality for each shot included. Non-linear editing is changes with a video without proper order.  
